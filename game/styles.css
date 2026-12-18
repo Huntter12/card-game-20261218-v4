@@ -564,3 +564,6 @@ button { font-family: inherit; cursor: pointer; }
 .title-fan .card.big .card-keywords, .title-fan .card.big .card-text { left: 34px; bottom: 42px; }
 .lane-slot { width: 248px; }
 .unit-name { font-size: 14px; }
+
+/* hand cards: keyword line replaces the kind line (no stacking) */
+.card:not(.big) .card-kind { display: none; }
